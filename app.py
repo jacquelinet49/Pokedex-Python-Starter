@@ -44,3 +44,11 @@ def moves1():
                 if newtype in move["type"]:
                         print(move["ename"])
 moves1()
+
+typep = input("What pokemon do u want to see the moves for").capitalize()
+ptype = pokemon["type"][typep]
+def moves2():
+        for move in mata:
+                if typep == move[ptype]:
+                        print(move["ename"])        
+moves2()
