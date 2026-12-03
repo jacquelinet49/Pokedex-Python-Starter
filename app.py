@@ -45,10 +45,10 @@ def moves1():
                         print(move["ename"])
 moves1()
 
-# typep = input("What pokemon do u want to see the moves for").capitalize()
-# ptype = pokedex[typep]["type"]
-# def moves2():
-#         for move in mata:
-#                 if typep == move[ptype]:
-#                         print(move["ename"])        
-# moves2()
+typep = input("What pokemon do u want to see the moves for").capitalize()
+ptype = pokedex[typep]["type"]
+def moves2():
+        for move in mata:
+                if typep == move[ptype]:
+                        print(move["ename"])        
+moves2()
